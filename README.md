@@ -1,5 +1,6 @@
 <p align="center">
   <img src="freteq-logo-white.svg" alt="logo" height="100px">
+  &ensp;&ensp;&ensp;&ensp;&ensp;
 </p>
 <h1 align="center">Freteq</h1>
 
