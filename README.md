@@ -1,4 +1,7 @@
-<h2>Hi there</h2>
+<p align="center">
+  <img src="freteq-logo-white.svg" alt="logo" height="100px">
+</p>
+<h1 align="center">Freteq</h1>
 
 ## Hello!
 I'm Daniel
