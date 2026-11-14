@@ -1,8 +1,4 @@
-<div align="center">
-  <h2>Hi there</h2>
-</div>
-
-<!-- [Korean version](https://youtube.com) !-->
+<h2>Hi there</h2>
 
 ## Hello!
 I'm Daniel
