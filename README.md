@@ -2,7 +2,6 @@
   <img src="github-thumbnail.png" alt="logo">
 
 ## Hello!
-I'm Daniel
 soon
 
 ##  Skills
