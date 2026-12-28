@@ -1,8 +1,5 @@
 <p align="center">
   <img src="github-thumbnail.png" alt="logo">
-  &ensp;&ensp;&ensp;&ensp;&ensp;
-</p>
-<h1 align="center">Freteq</h1>
 
 ## Hello!
 I'm Daniel
