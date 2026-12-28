@@ -7,6 +7,6 @@ soon
 ## skills
 | language | Libraries |
 | -------- | --------- |
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![js](https://img.shields.io/badge/Js-E1AD01?style=for-the-badge&logo=javascript&logoColor=white) ![cpp](https://img.shields.io/badge/Js-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) | discord.js |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![js](https://img.shields.io/badge/Js-E1AD01?style=for-the-badge&logo=javascript&logoColor=white) ![cpp](https://img.shields.io/badge/CPP-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) | discord.js |
 ## Libraries
 soon...
